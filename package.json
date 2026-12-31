@@ -6,7 +6,7 @@
   "scripts": {
     "start": "node server.js",
     "dev": "node server.js",
-    "build": "echo 'Build complete'"
+    "build": "node -e \"const fs=require('fs');fs.mkdirSync('dist',{recursive:true});for(const file of ['server.js','package.json','catalyst-pipelines.yml'])fs.copyFileSync(file,'dist/'+file)\""
   },
   "keywords": [
     "nodejs",
